@@ -1,0 +1,10 @@
+.deps/
+.qt-*/
+build*/
+*.user*
+*.log
+release/
+debug/
+Makefile*
+.qmake.stash
+node_modules/
